@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR3f0028/v1
+canonical_location: https://kanripo.org/bkk/KR3f0028/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 勿菴歷算書記
+  date: '2015-08-24 23:10:15.884357'
+  source:
+    repository: kanripo
+    path: KR3f0028
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0028_000.yaml, hash: 'sha256:e124717d624dc9b78a33bd92d6aafa714be94e8e886d5b6214eb9ce997370752'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0028_000.markers.yaml, hash: 'sha256:938d3a0eeb611ba273d6ab74a39c3cce095b2c8659b643393a82d2b4882a017e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0028_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 577
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3f0028_WYG_000-4a
+    span:
+    - body
+    - 577
+    - 18704
+  label: 勿菴歴算書記
+  type: section
+  level: 1
+hash: sha256:085aef91b09eb661909bd5d684368601e46b2142a44d3502f16319899be97007
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
