@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3f0028/v1
 canonical_location: https://kanripo.org/bkk/KR3f0028/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 勿菴歷算書記
   date: '2015-08-24 23:10:15.884357'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3f0028_000.yaml, hash: 'sha256:8d25eb9b145f3f8bc98751732de0e6e03475d8371a3867921322192fc501a7c7'}
+  - {seq: 0, filename: KR3f0028_000.yaml, hash: 'sha256:5488cfe54e8afe005ac2a62553e9a96f66c422fd1db3f8c96fbe26632a49e6e9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3f0028_000.markers.yaml, hash: 'sha256:6e23de1ee3bd133a8997fd401b19b13e36e42c1dd8f7fed252b10eed219415b2'}
+  - {seq: 0, role: markers, filename: assets/KR3f0028_000.markers.yaml, hash: 'sha256:bdd2784cf1b30698c6f1c5e3b2d8d86292712c93318bc987ff467ce7f8721f79'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,4 +44,7 @@ table_of_contents:
   label: 勿菴歴算書記
   type: section
   level: 1
-hash: sha256:3bddecb88dea07e122393eecd9016337fdd7ea2d691266bc7418d73f28d5e1c7
+hash: sha256:f64eccd49a0490f4cc3e36790eea19b21d1961f5dcbdd251c8dabccea3f1c755
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
